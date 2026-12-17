@@ -1,0 +1,3 @@
+.env
+VECTORSTORE_DIR
+__pycache__

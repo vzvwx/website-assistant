@@ -1,0 +1,18 @@
+streamlit  # for front end deveopment
+python-dotenv  # to access the API key from the .env file
+langchain  # to connect ChromaDB with LLM
+langchain-community  # to chat with LLM
+langchain-text-splitters  # to split the data into chunks
+langchain-chroma  # to connect langchain with ChromaDB
+langchain-huggingface  # to import embedding model
+langchain-groq  # to connect langchain with Groq
+chromadb  # to store the data in vector database
+unstructured  # to handle unstructured data of website
+sentence-transformers  # to access the embedding model
+torch  # to run the embedding model
+transformers  # to run the embedding model
+requests  # to access the website and get the data
+beautifulsoup4  # to scrape the data from the website
+tiktoken  # to count the tokens in a chunks
+lxml  # to parse the data from the website
+pydantic  # to validate the data
